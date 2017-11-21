@@ -44,7 +44,7 @@ To make use of Citron, you should:
 
     See _Generating the parser_ for the commands that can accomplish this.
 
- 3. The parsing interface
+ 3. Use the parser
 
     You can then use the parser class in your code, and provide it with inputs. You can optionally use Citron's lexer to generate the inputs for the parser.
 
