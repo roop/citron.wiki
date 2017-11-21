@@ -38,7 +38,7 @@ To make use of Citron, you should:
 
     See [_The Citron Grammar File_](Grammar-File) for information on how to write a grammar file.
 
- 2. Generate a parser
+ 2. Generate the parser
 
     To generate a parser, you should compile Citron and then run Citron on the grammar file.
 
